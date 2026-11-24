@@ -97,6 +97,14 @@ h2 { margin-bottom: 18px; font-family: var(--serif); font-size: clamp(34px, 4.1v
 .approach-card > p:last-of-type { max-width: 295px; margin-bottom: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
 .card-rule { width: 35px; height: 2px; position: absolute; left: 28px; bottom: 0; background: var(--gold); }
 
+.poster-showcase { padding-block: 18px 100px; display: grid; grid-template-columns: minmax(0, .9fr) minmax(350px, .9fr); align-items: center; gap: clamp(40px, 8vw, 105px); }
+.poster-copy { max-width: 480px; }
+.poster-copy h2 { max-width: 450px; }
+.poster-copy > p:not(.eyebrow) { margin-bottom: 25px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.poster-display { width: min(100%, 490px); justify-self: end; margin: 0; padding: 11px; border: 1px solid rgba(18,55,68,.1); border-radius: 9px; background: #fff; box-shadow: 0 22px 55px rgba(18,55,68,.12); }
+.poster-display img { width: 100%; height: auto; border-radius: 4px; }
+.poster-display figcaption { padding: 12px 7px 3px; color: var(--muted); font-family: var(--serif); font-size: 12px; text-align: center; }
+
 .journey-band { position: relative; overflow: hidden; background: var(--ink); color: #fff; }
 .journey-band::before, .journey-band::after { content: ""; position: absolute; width: 290px; height: 290px; border: 1px solid rgba(243,211,165,.17); border-radius: 44%; transform: rotate(45deg); }
 .journey-band::before { top: -185px; left: -108px; }
@@ -142,6 +150,7 @@ h2 { margin-bottom: 18px; font-family: var(--serif); font-size: clamp(34px, 4.1v
   .hero-note { align-items: flex-start; line-height: 1.6; }
   .approach-cards { grid-template-columns: 1fr 1fr; }
   .approach-card:last-child { grid-column: 1 / -1; min-height: 230px; }
+  .poster-showcase { grid-template-columns: minmax(0, .9fr) minmax(270px, .9fr); gap: 32px; }
   .journey-ornament { right: 24%; }
   .contact { gap: 35px; }
 }
@@ -179,6 +188,11 @@ h2 { margin-bottom: 18px; font-family: var(--serif); font-size: clamp(34px, 4.1v
   .approach-card, .approach-card:last-child { grid-column: auto; min-height: 0; padding: 25px 23px 28px; }
   .approach-card h3 { font-size: 22px; }
   .card-rule { left: 23px; }
+  .poster-showcase { padding-block: 0 65px; grid-template-columns: 1fr; gap: 25px; }
+  .poster-copy h2 { max-width: 380px; }
+  .poster-copy > p:not(.eyebrow) { font-size: 13px; }
+  .poster-display { width: min(100%, 470px); justify-self: center; padding: 8px; }
+  .poster-display figcaption { font-size: 11px; }
   .journey-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 23px; padding-block: 46px; }
   .journey-inner h2 { font-size: 36px; }
   .journey-inner > div:nth-child(2) > p:last-child { max-width: 300px; }
