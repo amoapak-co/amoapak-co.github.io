@@ -57,6 +57,8 @@ h1 em, h2 em { color: #8f6b44; font-weight: 400; }
 .button-primary { background: var(--ink); color: #fff; box-shadow: 0 8px 20px rgba(18,55,68,.12); }
 .button-primary:hover { background: #1a4c59; }
 .button-primary svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
+.button-secondary { border: 1px solid rgba(18,55,68,.24); background: #fffdfa; color: var(--ink); }
+.button-secondary:hover { border-color: var(--gold); background: #fbf6ef; }
 .text-link { color: var(--ink); font-size: 13px; font-weight: 680; text-decoration: none; }
 .text-link span { margin-left: 5px; color: var(--gold); transition: margin .2s ease; }
 .text-link:hover span { margin-left: 9px; }
